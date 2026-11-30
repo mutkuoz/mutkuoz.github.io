@@ -27,5 +27,10 @@ export const citations: Citation[] = [
 		title: 'A Comparative Benchmark for Structured Legal Reference Extraction from Turkish Tax Rulings',
 		venue: 'IEEE ASYU 2026',
 		doi: '10.1109/ASYU71790.2026.11772258'
+	},
+	{
+		title: 'Verify What Can Be Checked: Count-Reconciled Exhaustive Retrieval and Index Integrity for Legal RAG over 11 Million Turkish Court Decisions',
+		venue: 'Information',
+		doi: '10.3390/info17121200'
 	}
 ];
