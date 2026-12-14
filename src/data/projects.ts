@@ -71,6 +71,13 @@ export const projects: Project[] = [
 		body: '<p>a classifier that reads a turkish wikipedia article and says how it relates to the turkic world: core, modern, or unrelated. laya-multilingual fine-tuned for project: turkic blue, where it sifted ~59,000 articles down to 14,244 core ones. <a href="https://huggingface.co/mutkuoz/turkic-relevance-laya-multilingual" target="_blank" rel="noopener" class="chip">hugging face ↗</a></p>'
 	},
 	{
+		name: 'the adult science fair',
+		category: 'work',
+		status: 'live',
+		role: 'organizer · 2027',
+		body: '<p>a science fair for grown-ups, where people show their weirdest builds, experiments and prototypes. no pitch decks, no market analysis, no profitability required &mdash; all ages welcome. first edition in san francisco, second half of 2027. <a href="https://www.adultsciencefair.org" target="_blank" rel="noopener" class="chip">website ↗</a></p>'
+	},
+	{
 		name: 'turkhukuk.ai',
 		category: 'work',
 		status: 'live',

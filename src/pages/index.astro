@@ -63,7 +63,7 @@ function newsCase(html: string) {
 }
 // project bodies link relative to utku.space; on cv.utku.space they need the full origin
 const absolute = (html: string) => html.replace(/href="\//g, `href="${SITE}/`);
-const NAMES: Record<string, string> = { 'llm electrodes': 'LLM Electrodes', flydoom: 'FlyDOOM', octapar: 'Octapar', topazius: 'Topazius', labgpt: 'LabGPT', 'clade ai': 'Clade AI', 'mentoring @ bilsem': 'Mentoring at BİLSEM', sorubot: 'Sorubot', 'a.d.a': 'A.D.A', 'founder @ ananas studios': 'Ananas Studios', shoelace: 'Shoelace' };
+const NAMES: Record<string, string> = { 'the adult science fair': 'The Adult Science Fair', 'llm electrodes': 'LLM Electrodes', flydoom: 'FlyDOOM', octapar: 'Octapar', topazius: 'Topazius', labgpt: 'LabGPT', 'clade ai': 'Clade AI', 'mentoring @ bilsem': 'Mentoring at BİLSEM', sorubot: 'Sorubot', 'a.d.a': 'A.D.A', 'founder @ ananas studios': 'Ananas Studios', shoelace: 'Shoelace' };
 const pname = (n: string) => NAMES[n] ?? n;
 const CATS: Record<string, string> = { 'open-source': 'Open source', work: 'Work', unpublished: 'Unpublished' };
 const cats = categories.map((key) => ({ key, title: CATS[key] ?? key, icon: categoryIcon[key], items: projects.filter((p) => p.category === key) }));
