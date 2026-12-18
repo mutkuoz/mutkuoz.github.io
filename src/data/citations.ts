@@ -32,5 +32,10 @@ export const citations: Citation[] = [
 		title: 'Verify What Can Be Checked: Count-Reconciled Exhaustive Retrieval and Index Integrity for Legal RAG over 11 Million Turkish Court Decisions',
 		venue: 'Information',
 		doi: '10.3390/info17121200'
+	},
+	{
+		title: 'From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation',
+		venue: 'arXiv',
+		doi: '10.48550/arXiv.2612.25729'
 	}
 ];
