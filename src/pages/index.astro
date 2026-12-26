@@ -88,7 +88,7 @@ const sat = { math: 800, rw: 740 };
 const index = [
 	{ k: 'Age', v: age0.toFixed(9), id: 'idxAge', chg: 'live', cls: 'up' },
 	{ k: 'Years coding', v: String(new Date(NOW).getFullYear() - CODING_SINCE), id: 'idxDev', chg: `since ’${String(CODING_SINCE).slice(2)}`, cls: 'up' },
-	{ k: 'GPA, unweighted', v: '4.00', chg: 'max', cls: 'max' },
+	{ k: 'GPA, unweighted', v: '3.90', chg: '', cls: '' },
 	{ k: 'SAT math', v: String(sat.math), chg: 'max', cls: 'max' },
 	{ k: 'SAT R&W', v: String(sat.rw), chg: '', cls: '' },
 	{ k: 'AP Calculus AB', v: '5', chg: 'max', cls: 'max' },
@@ -119,7 +119,7 @@ const years = Array.from({ length: LAST - FIRST + 1 }, (_, i) => FIRST + i);
 const cvData = {
 	email: 'm@utku.space',
 	sat,
-	gpa: '4.00 unweighted',
+	gpa: '3.90 unweighted',
 	ap: { 'calculus ab': 5, 'calculus bc': 5, 'cs principles': 5, 'cs a': 5 },
 	papers: 4,
 	codingSince: CODING_SINCE,
@@ -1186,7 +1186,7 @@ html.intro-on #intro { display: block; position: fixed; inset: 0; z-index: 10000
 		help: () => 'whoami · age · index · sat · gpa · ap · projects · open &lt;name&gt; · papers · honours · year &lt;yyyy&gt; · contact · coffee · lift · fly · eggs · hire · date · clear · exit',
 		whoami: () => 'Mehmet Utku Öztürk. Machine learning developer and AI researcher, Ankara.\nUnpredictable, unsatisfied, unconventional.',
 		age: () => age(Date.now()).toFixed(12) + ' years. Still compiling.',
-		index: () => ['AGE              ' + age(Date.now()).toFixed(9) + '  ▲ live', 'YEARS CODING     ' + (new Date().getFullYear() - data.codingSince) + '         ▲ since 2016', 'GPA (UNW)        4.00      ★', 'SAT MATH         ' + data.sat.math + '       ★', 'SAT R&amp;W          ' + data.sat.rw, 'AP CALC AB/BC    5 / 5     ★', 'AP CSP / CSA     5 / 5     ★', 'PAPERS           ' + data.papers_.length].join('\n'),
+		index: () => ['AGE              ' + age(Date.now()).toFixed(9) + '  ▲ live', 'YEARS CODING     ' + (new Date().getFullYear() - data.codingSince) + '         ▲ since 2016', 'GPA (UNW)        3.90', 'SAT MATH         ' + data.sat.math + '       ★', 'SAT R&amp;W          ' + data.sat.rw, 'AP CALC AB/BC    5 / 5     ★', 'AP CSP / CSA     5 / 5     ★', 'PAPERS           ' + data.papers_.length].join('\n'),
 		sat: () => 'math                ' + bar(data.sat.math, 800) + ' ' + data.sat.math + '\nreading &amp; writing ' + bar(data.sat.rw, 800) + ' ' + data.sat.rw,
 		gpa: () => data.gpa + '.',
 		ap: () => Object.entries(data.ap).map(([k, v]) => ('ap ' + k).padEnd(22) + v).join('\n'),
