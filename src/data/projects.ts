@@ -110,7 +110,7 @@ export const projects: Project[] = [
 		category: 'work',
 		status: 'shelved',
 		role: 'developer · 2022–23',
-		body: '<p>an ai platform that generates exam questions and manages students&rsquo; study sessions. very unsuccessfully fine-tuned an llm. amateur work — but not bad for a 14-year-old.</p>'
+		body: '<p>an ai platform that generates exam questions and manages students&rsquo; study sessions. very unsuccessfully fine-tuned an llm. amateur work — but not bad for a 13-year-old.</p>'
 	},
 	{
 		name: 'a.d.a',
