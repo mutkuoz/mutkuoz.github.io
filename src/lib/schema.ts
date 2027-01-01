@@ -26,7 +26,7 @@ export function buildSchema({ canonical, title, description, articles }: { canon
 		image: OG_IMAGE,
 		jobTitle: 'Machine Learning Developer & AI Researcher',
 		description:
-			'Machine learning developer and AI researcher focused on artificial consciousness, neuro-symbolic AI, and agentic "thinking" systems. Started programming at 8, working on machine learning since 13.',
+			'Machine learning developer and AI researcher focused on artificial consciousness, neuro-symbolic AI, and agentic "thinking" systems. Started programming at 8.',
 		disambiguatingDescription:
 			'Machine learning developer from Ankara, Türkiye; technical co-founder of turkhukuk.ai, R&D on LabGPT, creator of FlyDOOM, LLM Electrodes, 007captcha and Topazius, and first author of HukukBERT.',
 		email: 'mailto:m@utku.space',
