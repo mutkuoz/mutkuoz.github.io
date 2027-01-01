@@ -109,7 +109,7 @@ export const projects: Project[] = [
 		name: 'sorubot',
 		category: 'work',
 		status: 'shelved',
-		role: 'developer · 2022–23',
+		role: 'developer · 2021–22',
 		body: '<p>an ai platform that generates exam questions and manages students&rsquo; study sessions. very unsuccessfully fine-tuned an llm. amateur work — but not bad for a 12-year-old.</p>'
 	},
 	{
